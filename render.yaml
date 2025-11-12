@@ -1,0 +1,12 @@
+
+services:
+  - type: web
+    name: tg-circle-bot
+    env: python
+    plan: starter
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "bash start.sh"
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
